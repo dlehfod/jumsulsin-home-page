@@ -2,6 +2,13 @@
   "redirects": [
     {
       "source": "/(.*)",
+      "has": [{ "type": "host", "value": "sokmaum.kr" }],
+      "destination": "https://m.site.naver.com/1tRze",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.sokmaum.kr" }],
       "destination": "https://m.site.naver.com/1tRze",
       "permanent": false
     }
