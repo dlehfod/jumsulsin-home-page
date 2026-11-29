@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://m.site.naver.com/1tRze",
+      "permanent": false
+    }
+  ]
+}
