@@ -267,7 +267,7 @@ function Hero() {
           </motion.p>
 
           <h1 aria-label={H.title.map((l) => l.replace(/<[^>]+>/g, "")).join(" ")}
-            className="text-[clamp(32px,5.4vw,76px)] font-extrabold leading-[1.25] tracking-[-0.045em] sm:leading-[1.3]">
+            className="whitespace-nowrap text-[clamp(28px,4.6vw,66px)] font-extrabold leading-[1.25] tracking-[-0.045em] sm:leading-[1.3]">
             {H.title.map((l, i) => (
               <HeroLine key={i} html={l} start={TITLE_START + i * LINE_GAP} />
             ))}
