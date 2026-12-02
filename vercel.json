@@ -1,14 +1,24 @@
 {
   "redirects": [
     {
-      "source": "/(.*)",
-      "has": [{ "type": "host", "value": "sokmaum.kr" }],
+      "source": "/((?!naverc98649781d6ffe0f5fc06a2e573ac6c8\\.html).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "sokmaum.kr"
+        }
+      ],
       "destination": "https://m.site.naver.com/1tRze",
       "permanent": false
     },
     {
-      "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.sokmaum.kr" }],
+      "source": "/((?!naverc98649781d6ffe0f5fc06a2e573ac6c8\\.html).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.sokmaum.kr"
+        }
+      ],
       "destination": "https://m.site.naver.com/1tRze",
       "permanent": false
     }
