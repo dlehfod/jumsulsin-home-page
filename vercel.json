@@ -9,7 +9,13 @@
         }
       ],
       "destination": "https://m.site.naver.com/1tRze",
-      "permanent": false
+      "permanent": false,
+      "missing": [
+        {
+          "type": "query",
+          "key": "kakao"
+        }
+      ]
     },
     {
       "source": "/((?!naverc98649781d6ffe0f5fc06a2e573ac6c8\\.html).*)",
@@ -20,7 +26,13 @@
         }
       ],
       "destination": "https://m.site.naver.com/1tRze",
-      "permanent": false
+      "permanent": false,
+      "missing": [
+        {
+          "type": "query",
+          "key": "kakao"
+        }
+      ]
     }
   ]
 }
