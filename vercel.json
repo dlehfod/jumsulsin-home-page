@@ -1,7 +1,7 @@
 {
   "redirects": [
     {
-      "source": "/((?!naverc98649781d6ffe0f5fc06a2e573ac6c8\\.html).*)",
+      "source": "/((?!.*\\.).*)",
       "has": [
         {
           "type": "host",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "source": "/((?!naverc98649781d6ffe0f5fc06a2e573ac6c8\\.html).*)",
+      "source": "/((?!.*\\.).*)",
       "has": [
         {
           "type": "host",
